@@ -3,7 +3,7 @@
     "description": "The WatchTower15 PHP SDK's Symfony bundle.",
     "type": "symfony-bundle",
     "license": "MIT",
-    "homepage": "https://docs.watchtower15.com",
+    "homepage": "https://developer.watchtower15.com/sdks/php/symfony/",
     "support": {
         "source": "https://github.com/watchtower15/watchtower15-symfony",
         "email": "contact@watchtower15.com"
